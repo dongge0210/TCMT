@@ -7,3 +7,7 @@
 [submodule "TCMT-M-viewer"]
 	path = TCMT-M-viewer
 	url = https://github.com/dongge0210/TCMT-M-Viewer.git
+[submodule "TUI-d"]
+	path = TUI-d
+	url = ./TUI-d
+	branch = main
