@@ -9,5 +9,5 @@
 	url = https://github.com/dongge0210/TCMT-M-Viewer.git
 [submodule "TUI-d"]
 	path = TUI-d
-	url = ./TUI-d
+	url = https://github.com/dongge0210/TUI-d.git
 	branch = main
