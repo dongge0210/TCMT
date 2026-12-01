@@ -11,3 +11,6 @@
 	path = TUI-d
 	url = https://github.com/dongge0210/TUI-d.git
 	branch = main
+[submodule "docs_Decomposer"]
+	path = docs_Decomposer
+	url = https://github.com/dongge0210/docs-decomposer

@@ -6,5 +6,4 @@
 # Local scratch and generated artifacts
 .tmp/
 .code-security/
-docs_Decomposer/
 *.log
